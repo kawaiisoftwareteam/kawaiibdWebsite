@@ -294,6 +294,12 @@ const MainNav = () => {
                   {t('nav.companies')}
                 </Link>
                 <Link
+                  href={localizedPath('/terminal-3')}
+                  className={`mainNav__link ${isLinkActive('/terminal-3') ? 'mainNav__link--active' : ''}`}
+                >
+                  {t('nav.terminal3')}
+                </Link>
+                <Link
                   href={localizedPath('/career')}
                   className={`mainNav__link ${isLinkActive('/career') ? 'mainNav__link--active' : ''}`}
                 >
@@ -367,6 +373,13 @@ const MainNav = () => {
             onClick={closeSidebar}
           >
             {t('nav.companies')}
+          </Link>
+          <Link
+            href={localizedPath('/terminal-3')}
+            className={`mobileSidebar__link ${isLinkActive('/terminal-3') ? 'mobileSidebar__link--active' : ''}`}
+            onClick={closeSidebar}
+          >
+            {t('nav.terminal3')}
           </Link>
           <Link
             href={localizedPath('/career')}

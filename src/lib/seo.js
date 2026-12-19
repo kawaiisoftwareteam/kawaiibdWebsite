@@ -212,6 +212,23 @@ export const PAGE_SEO = {
         '染谷俊介博士によるカワイグループのBIM・Construction DXセミナーに登録。デジタル建設、日本の基準、キャリアにつながるBIMスキルを対面で学べます。',
     },
   },
+  '/terminal-3': {
+    en: {
+      title: 'Dhaka Airport Third Terminal | Bangladesh–Japan Cooperation | Kawaii Group',
+      description:
+        'Explore the Third Terminal of Hazrat Shahjalal International Airport, Dhaka — a JICA-backed project that showcases Bangladesh–Japan cooperation, modern airport facilities, and new economic opportunities.',
+    },
+    bn: {
+      title: 'ঢাকা বিমানবন্দরের তৃতীয় টার্মিনাল | বাংলাদেশ–জাপান সহযোগিতা | কাওয়াই গ্রুপ',
+      description:
+        'ঢাকার হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের তৃতীয় টার্মিনাল সম্পর্কে জানুন—JICA-সমর্থিত এই প্রকল্প বাংলাদেশ–জাপান সহযোগিতা, আধুনিক বিমানবন্দর সুবিধা ও নতুন অর্থনৈতিক সুযোগের উদাহরণ।',
+    },
+    ja: {
+      title: 'ダッカ空港 第3ターミナル | バングラデシュ・日本協力 | カワイグループ',
+      description:
+        'ダッカのハズラット・シャージャラール国際空港 第3ターミナルをご紹介。JICAが支援するこのプロジェクトは、バングラデシュと日本の協力、近代的な空港設備、新たな経済機会を象徴しています。',
+    },
+  },
   '/news': {
     en: {
       title: 'News & Media | Kawaii Group',

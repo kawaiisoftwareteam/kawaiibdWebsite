@@ -16,7 +16,8 @@
     "getInTouch": "Get in Touch",
     "joinUsOn": "Join us on:",
     "tagline": "A Japan-Bangladesh Joint Venture Company",
-    "copyright": "Copyright © 2024 Kawaii Group Bangladesh. All rights reserved."
+    "copyright": "Copyright © 2024 Kawaii Group Bangladesh. All rights reserved.",
+    "terminal3": "Dhaka Airport"
   },
   "footer": {
     "aboutBlurb": "Kawaii Group was founded with one core idea: to create opportunities. Whether it's helping businesses thrive or guiding individuals to new career paths, we are passionate about making a difference. With roots deep in both Japan and Bangladesh, our journey over the past 37 years has been about fostering connections—between countries, businesses, and people. Through innovation, education, and strategic partnerships, we aim to uplift communities and empower futures.",
@@ -2280,6 +2281,99 @@
         "Prepare for the Japanese practical interview session"
       ],
       "done": "Back to page"
+    }
+  },
+  "terminal3": {
+    "eyebrow": "Bangladesh–Japan Cooperation",
+    "title": "Dhaka Airport’s Third Terminal: A New Era for Bangladesh’s Aviation Industry",
+    "intro": [
+      "The Third Terminal of Hazrat Shahjalal International Airport marks a significant milestone in Bangladesh’s aviation sector. Designed to meet international standards, this modern infrastructure project aims to improve passenger experiences, expand air connectivity, and strengthen Bangladesh’s position in the global aviation industry.",
+      "With advanced technology, modern facilities, and Japanese financial and technical assistance, the terminal represents a major step toward the country’s long-term development."
+    ],
+    "imgAlt1": "Hazrat Shahjalal International Airport Terminal 3 main entrance",
+    "imgAlt2": "Aerial view of Hazrat Shahjalal International Airport Terminal 3 in Dhaka",
+    "overview": {
+      "title": "Project Overview",
+      "items": [
+        {
+          "label": "Terminal Area",
+          "value": "Around 230,000 square metres"
+        },
+        {
+          "label": "Financial Partner",
+          "value": "Japan International Cooperation Agency (JICA)"
+        },
+        {
+          "label": "Location",
+          "value": "Hazrat Shahjalal International Airport, Dhaka, Bangladesh"
+        }
+      ]
+    },
+    "facilities": {
+      "title": "Modern Facilities and Technology",
+      "intro": "The Third Terminal has been designed to provide a world-class travel experience through advanced infrastructure and passenger services. Its major facilities include:",
+      "items": [
+        "Modern check-in counters",
+        "Advanced immigration facilities",
+        "Automated baggage handling systems",
+        "Passenger boarding bridges",
+        "Advanced security screening technology",
+        "Duty-free shopping outlets",
+        "Premium passenger lounges",
+        "Modern restaurants and cafés",
+        "Multi-level car parking",
+        "Advanced cargo handling facilities"
+      ],
+      "outro": "These facilities are expected to reduce passenger congestion, improve operational efficiency, and make international travel more convenient."
+    },
+    "cooperation": {
+      "title": "Bangladesh–Japan Cooperation",
+      "paragraphs": [
+        "The Third Terminal is also an important example of bilateral cooperation between Bangladesh and Japan.",
+        "Japan has played a significant role in financing and supporting the project. Japanese companies, including Mitsubishi Corporation and Fujita Corporation, participated in its construction alongside South Korea’s Samsung C&T Corporation.",
+        "Japanese involvement in the terminal’s proposed operation and maintenance could introduce advanced airport management practices, modern technology, and international service standards."
+      ]
+    },
+    "benefits": {
+      "title": "Economic Benefits for Bangladesh",
+      "intro": "The successful operation of the Third Terminal could create significant opportunities across several sectors.",
+      "items": [
+        {
+          "title": "Employment Opportunities",
+          "text": "The terminal could generate direct and indirect employment in aviation, hospitality, logistics, security, retail, and airport management."
+        },
+        {
+          "title": "Tourism Development",
+          "text": "Improved airport facilities could encourage international tourists to visit Bangladesh and strengthen the country’s tourism industry."
+        },
+        {
+          "title": "Foreign Investment",
+          "text": "Modern aviation infrastructure can make Bangladesh a more attractive destination for international businesses and foreign investors."
+        },
+        {
+          "title": "International Trade",
+          "text": "Advanced cargo handling facilities could improve import and export operations, supporting Bangladesh’s growing economy."
+        },
+        {
+          "title": "Improved Passenger Experience",
+          "text": "The terminal is expected to provide faster passenger processing, better baggage management, and more comfortable travel facilities, particularly for expatriate Bangladeshis."
+        }
+      ]
+    },
+    "challenges": {
+      "title": "Challenges and Future Prospects",
+      "paragraphs": [
+        "Despite its impressive infrastructure, the terminal’s long-term success will depend on effective management, skilled manpower, operational readiness, and coordination among government agencies and international partners.",
+        "Ensuring transparent management, maintaining service quality, and introducing modern digital systems will be essential to achieving the project’s objectives."
+      ]
+    },
+    "conclusion": {
+      "title": "Conclusion",
+      "paragraphs": [
+        "The Third Terminal of Hazrat Shahjalal International Airport is more than just a modern airport terminal. It represents Bangladesh’s ambition to become a competitive and internationally connected aviation destination.",
+        "With effective management and successful implementation, the terminal could contribute significantly to economic growth, tourism, international trade, and employment.",
+        "Furthermore, the project demonstrates the potential of Bangladesh–Japan cooperation in infrastructure, technology, investment, and long-term economic partnership."
+      ]
     }
   }
 }
