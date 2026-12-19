@@ -8,9 +8,9 @@ const PUBLIC_IMAGE_SIZES = {
     width: 1600,
     height: 1234,
   },
-  '/bussiness/business-coworkers-discussing-new-ideas-brainstorming-together-looking-new-project-document.jpg': {
-    width: 6000,
-    height: 4000,
+  '/bussiness/business-coworkers-discussing-new-ideas-brainstorming-together-looking-new-project-document.webp': {
+    width: 1600,
+    height: 1067,
   },
   '/sister-slider/achieve_japan.webp': { width: 1024, height: 1024 },
   '/sister-slider/biman_holidays.webp': { width: 1024, height: 1024 },

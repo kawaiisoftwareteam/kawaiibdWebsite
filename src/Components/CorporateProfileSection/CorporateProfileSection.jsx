@@ -81,10 +81,10 @@ const CorporateProfileSection = () => {
               <div className="cp_lead__photoWrap">
                 <img
                   className="cp_lead__photo"
-                  src="/image.png"
+                  src="/image.webp"
                   alt={t('corporate.values.representative')}
-                  width="180"
-                  height="180"
+                  width="1200"
+                  height="1518"
                   loading="lazy"
                   decoding="async"
                 />

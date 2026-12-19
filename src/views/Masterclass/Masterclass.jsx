@@ -25,7 +25,6 @@ import {
   FaAward
 } from 'react-icons/fa';
 
-const masterclassVideo = '/videos/someya.mp4';
 const masterclassVideoPoster = '/videos/someya_poster.webp';
 const REGISTRATION_OPEN = false;
 
@@ -107,30 +106,9 @@ const Masterclass = () => {
   const [mounted, setMounted] = useState(false);
 
   const formRef = useRef(null);
-  const videoRef = useRef(null);
 
   useEffect(() => {
     setMounted(true);
-  }, []);
-
-  // Pause & reset video when it scrolls out of view
-  useEffect(() => {
-    const video = videoRef.current;
-    if (!video) return undefined;
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry.isIntersecting) {
-          video.pause();
-          video.currentTime = 0;
-          video.load(); // restore poster frame
-        }
-      },
-      { threshold: 0.25 }
-    );
-
-    observer.observe(video);
-    return () => observer.disconnect();
   }, []);
 
   // Countdown timer logic
@@ -588,18 +566,14 @@ const Masterclass = () => {
             <h3 className="text-xl sm:text-2xl font-black text-slate-900 mb-4 sm:mb-6 tracking-tight">
               {t('masterclass.video.title')}
             </h3>
-            <div className="rounded-2xl overflow-hidden border border-slate-200/80 bg-black shadow-lg aspect-video">
-              <video
-                ref={videoRef}
-                className="w-full h-full object-contain"
-                controls
-                preload="metadata"
-                playsInline
-                poster={masterclassVideoPoster}
-              >
-                <source src={masterclassVideo} type="video/mp4" />
-                {t('masterclass.video.unsupported')}
-              </video>
+            <div className="rounded-2xl overflow-hidden border border-slate-200/80 bg-slate-100 shadow-lg aspect-video">
+              <img
+                loading="lazy"
+                decoding="async"
+                {...resolveImage(masterclassVideoPoster)}
+                alt={t('masterclass.video.title')}
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
 

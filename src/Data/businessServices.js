@@ -14,7 +14,7 @@ import partnershipImg from '../Assets/services/Strategic Business Partnerships.w
 
 const ecommerceImg = '/bussiness/online-payment-purchase-e-commerce-buy-icon.webp';
 const staffingImg =
-  '/bussiness/business-coworkers-discussing-new-ideas-brainstorming-together-looking-new-project-document.jpg';
+  '/bussiness/business-coworkers-discussing-new-ideas-brainstorming-together-looking-new-project-document.webp';
 
 export const businessServices = [
   {
