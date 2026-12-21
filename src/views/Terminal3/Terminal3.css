@@ -27,7 +27,7 @@
   position: relative;
   margin: 0;
   width: 100%;
-  height: clamp(540px, 88vh, 940px);
+  height: clamp(540px, 88vh, 1300px);
   overflow: hidden;
   background: #cfe0f3;
 }
@@ -42,7 +42,7 @@
 }
 
 .terminal3__hero-img--a {
-  object-position: center 12%;
+  object-position: center 8%;
 }
 
 .terminal3__hero-img--b {
