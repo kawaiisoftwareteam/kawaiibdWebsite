@@ -68,6 +68,9 @@ const NewsMedia = () => {
           <p className="newsMedia__intro">{t('newsMedia.intro')}</p>
         </header>
 
+        {/* Temporarily hidden (commented out): Japanese Leaders Visit article, Visit Gallery and guest list.
+            To show it again, remove this comment wrapper. */}
+        {/*
         <article className="newsMedia__feature" id="japan-visit">
           <button
             type="button"
@@ -166,6 +169,7 @@ const NewsMedia = () => {
             </ul>
           </section>
         )}
+        */}
 
         <article className="newsMedia__feature newsMedia__feature--secondary" id="bim-seminar">
           <div className="newsMedia__featureMedia">
