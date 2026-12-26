@@ -5,27 +5,29 @@ import Link from 'next/link';
 import './HomeVisiting.css';
 import { useLocale } from '../../i18n/LocaleContext';
 
+// Temporarily hidden (commented out): Welcome Ceremony, Naoki Kazama, Osamu Uemura and Takuya Suzuki cards.
+// To show one again, uncomment its entry here and its line in PHOTO_INDEX below.
 const VISITING_IMAGES = [
-  {
-    key: 'welcome',
-    src: '/news-media/visiting/welcome.jpeg',
-    orient: 'landscape',
-  },
-  {
-    key: 'kazama',
-    src: '/news-media/visiting/naoki-kazama.jpeg',
-    orient: 'portrait',
-  },
-  {
-    key: 'uemura',
-    src: '/news-media/visiting/osamu-uemura.jpeg',
-    orient: 'portrait',
-  },
-  {
-    key: 'suzuki',
-    src: '/news-media/visiting/takuya-suzuki.jpeg',
-    orient: 'portrait',
-  },
+  // {
+  //   key: 'welcome',
+  //   src: '/news-media/visiting/welcome.jpeg',
+  //   orient: 'landscape',
+  // },
+  // {
+  //   key: 'kazama',
+  //   src: '/news-media/visiting/naoki-kazama.jpeg',
+  //   orient: 'portrait',
+  // },
+  // {
+  //   key: 'uemura',
+  //   src: '/news-media/visiting/osamu-uemura.jpeg',
+  //   orient: 'portrait',
+  // },
+  // {
+  //   key: 'suzuki',
+  //   src: '/news-media/visiting/takuya-suzuki.jpeg',
+  //   orient: 'portrait',
+  // },
   {
     key: 'hameem',
     src: '/news-media/visiting/ha-meem-group.jpeg',
@@ -34,6 +36,15 @@ const VISITING_IMAGES = [
 ];
 
 const PREVIEW_COUNT = 2;
+
+// Index of each card's text in home.visiting.photos (kept fixed so hidden cards don't shift the text)
+const PHOTO_INDEX = {
+  // welcome: 0,
+  // kazama: 1,
+  // uemura: 2,
+  // suzuki: 3,
+  hameem: 4,
+};
 
 const ArrowIcon = () => (
   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -72,7 +83,7 @@ const HomeVisiting = () => {
   }, [lightbox, closeLightbox]);
 
   const openLightbox = (image, index) => {
-    const photo = photos[index] || {};
+    const photo = photos[PHOTO_INDEX[image.key]] || {};
     setLightbox({
       src: image.src,
       title: photo.title || '',
@@ -99,8 +110,8 @@ const HomeVisiting = () => {
 
         <div className={`homeVisit__grid${expanded ? ' homeVisit__grid--expanded' : ''}`}>
           {visibleImages.map((image, index) => {
-            const photo = photos[index] || {};
-            const isHero = index === 0 && !expanded;
+            const photo = photos[PHOTO_INDEX[image.key]] || {};
+            const isHero = index === 0 && !expanded && image.orient === 'landscape';
             return (
               <figure
                 key={image.key}
